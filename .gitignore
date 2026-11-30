@@ -1,0 +1,19 @@
+# Datasets & PDFs
+*.csv
+*.CSV
+*.pdf
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Vector Store Cache & Secrets
+chroma_db/
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
